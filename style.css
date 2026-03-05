@@ -1,0 +1,82 @@
+h1
+{
+	color: indianred;
+	text-shadow: 
+	-1px -1px 0 white,
+	 1px -1px 0 white,
+	-1px  1px 0 white,
+	 1px  1px 0 white;
+	 background-color: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 10px;
+}
+body
+{ 
+	background-image: url("champi.jpg");
+    background-size: 700px ;
+    text-align: center;
+	color: black;
+	text-shadow: 
+	-1px -1px 0 white,
+	 1px -1px 0 white,
+	-1px  1px 0 white,
+	 1px  1px 0 white;
+}
+p
+{
+	background-color: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 10px;
+}
+img
+{
+	border: 5px solid white;
+	border-radius: 15px;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+li
+{
+    color: darkred;
+	text-shadow: 
+	-1px -1px 0 white,
+	 1px -1px 0 white,
+	-1px  1px 0 white,
+	 1px  1px 0 white;
+	 
+}
+h2
+{
+	color: lightpink;
+	text-shadow: 
+	-1px -1px 0 black,
+	 1px -1px 0 black,
+	-1px  1px 0 black,
+	 1px  1px 0 black;
+	 background-color: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 10px;
+}
+h4
+{
+	color: darkred;
+	text-shadow: 
+	-1px -1px 0 white,
+	 1px -1px 0 white,
+	-1px  1px 0 white,
+	 1px  1px 0 white;
+	 background-color: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 10px;
+}
+h3
+{
+	color: indianred;
+	text-shadow: 
+	-1px -1px 0 white,
+	 1px -1px 0 white,
+	-1px  1px 0 white,
+	 1px  1px 0 white;
+	 background-color: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 10px;
+}
